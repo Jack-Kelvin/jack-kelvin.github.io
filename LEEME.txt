@@ -1,0 +1,34 @@
+PÁGINA WEB DE CARDENAS GROUP S.A.C.
+
+ARCHIVOS
+  datos.js       Textos y datos. Es el que más vas a cambiar.
+  index.html     Estructura, colores y diseño de la página.
+  logo.webp, logo-horizontal.webp   Logos.
+  foto.webp      Tu foto.   dron.webp, puente.webp   Fotos de dron.
+  video-*.mp4    Videos cortos; cada uno tiene su imagen .webp.
+  iconos         Carpeta con los íconos de las herramientas.
+  saira.woff2    Letra de los títulos. No la modifiques.
+
+CÓMO CAMBIAR ALGO
+  1. Descomprime la carpeta y guarda una copia de respaldo.
+  2. Abre datos.js con el Bloc de notas o Visual Studio Code.
+  3. Cambia el texto entre comillas y guarda (Ctrl + G o Ctrl + S).
+  4. Abre index.html con doble clic. Si ya estaba abierto, presiona F5.
+  Si la página sale incompleta, falta una comilla o una coma en datos.js.
+
+CAMBIOS FRECUENTES
+  WhatsApp:  whatsapp: '51' seguido de los 9 dígitos, todo dentro de las comillas
+  Tu foto:   copia foto.jpg en la carpeta y escribe foto: 'foto.jpg'
+  Una obra:  copia una línea de "proyectos" y cambia sus datos
+  Fondos:    en datos.js busca la parte FONDOS
+  Videos:    usa clips cortos, de menos de 10 MB; no subas los originales del dron
+  Colores:   en index.html busca (Ctrl + F) la palabra COLORES
+  Guías de Investigación y calculadoras: están al final de index.html
+
+CÓMO PUBLICARLA GRATIS EN GITHUB PAGES
+  1. Crea una cuenta en github.com.
+  2. Crea un repositorio público llamado TU-USUARIO.github.io
+  3. Sube todo lo que hay dentro de la carpeta (también la carpeta iconos), no el .zip.
+  4. Entra a Settings > Pages y elige la rama main.
+  5. En unos minutos estará en https://TU-USUARIO.github.io
+  Lo que subas será público: no pongas datos que no quieras mostrar.
