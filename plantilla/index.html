@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[[TITULO]]</title>
+<meta name="description" content="[[DESCRIPCION]]">
+<!-- Vista previa al compartir el enlace -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="[[TITULO]]">
+<meta property="og:title" content="[[TITULO]] | [[LEMA]]">
+<meta property="og:description" content="[[DESCRIPCION]]">
+<meta property="og:url" content="[[ENLACE]]">
+<meta property="og:image" content="[[ENLACE]]portada.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Logo de Cardenas Group S.A.C.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+@font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
+/* Los colores se cambian en datos.py */
+:root{--red:[[rojo]];--ink:[[fondo]];--sur:[[tarjeta|.88]];--line:[[borde]];--mut:[[texto_suave]];--gold:[[dorado]];--white:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;color-scheme:dark;background:var(--ink);color:#fff;font:17px/1.6 "Open Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,"Arial Black",sans-serif;font-stretch:112%;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:21px}p{margin:0}a{color:inherit}
+.w{max-width:1240px;margin:auto}.band{padding:clamp(56px,7vw,100px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:6px;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none}
+.btn:hover{background:#ffc03a}.alt{background:[[fondo|.6]];color:#fff;border:1.5px solid #7a5b57}.alt:hover{background:#2a1a19}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#fondo{position:fixed;inset:0;z-index:-1;background:var(--ink) center/cover}#fondo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#fondo::after{content:"";position:absolute;inset:0;background:[[fondo|.74]]}#fondo.ini::after{background:linear-gradient(90deg,[[fondo|.84]],[[fondo|.3]] 80%)}
+.pg{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:12px}.pg li{display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 6px 14px;border:1px solid var(--line);border-radius:12px;background:var(--sur);font-size:14px;line-height:1.25;text-align:center;color:var(--mut)}.pg img{width:56px;height:56px;border-radius:10px}
+@media(max-width:1050px){.pg{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}}
+</style>
+<div id="fondo" aria-hidden="true"></div>
+<style>
+header{position:sticky;top:0;z-index:5;background:[[fondo|.98]];border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .w{display:flex;align-items:center;gap:26px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font:700 18px/1.1 Saira,Arial,sans-serif}
+.brand img,.no img,footer img{background:[[fondo_logo]]}
+.brand img{width:206px;height:auto;padding:8px 14px;border-radius:10px}.no img{padding:20px;border-radius:50%}footer img{padding:6px;border-radius:50%}nav.m{display:flex;gap:2px;padding:5px;border:1px solid var(--line);border-radius:11px;background:var(--sur);overflow-x:auto;scrollbar-width:none}
+nav.m a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid transparent;border-radius:8px;text-decoration:none;font-size:15px;color:var(--mut)}
+nav.m a:hover{color:#fff}nav.m a[aria-current]{color:#fff;font-weight:600;background:[[menu_activo]];border-color:[[menu_borde]]}header .btn{min-height:44px;padding:8px 18px}
+@media(max-width:1340px){header .w{flex-wrap:wrap;gap:10px 16px}.brand{flex:1 1 0}nav.m{order:3;width:100%}}
+</style>
+<header><div class="w"><a class="brand" href="#inicio"><img src="logo-horizontal.webp" width="860" height="284" alt="Cardenas Group S.A.C., inicio"></a>
+<nav class="m" id="menu" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#recursos">Recursos</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#contacto">Cotizar</a></div></header>
+<main>
+<!-- ========== INICIO ========== -->
+<div data-v="inicio">
+<style>
+.hero{position:relative;overflow:hidden;padding:0 max(5vw,16px);}
+.hero .w{min-height:min(820px,calc(100vh - 73px));display:flex;flex-direction:column}
+.tx{position:relative;z-index:2;margin:auto 0;padding:48px 0;width:min(100%,760px);pointer-events:none}.tx a{pointer-events:auto}
+.hero h1{font-size:clamp(40px,6vw,84px);line-height:1.02}.hero h1 span{display:block;color:var(--gold)}
+.tx p{margin:22px 0 30px;font-size:18px;color:#e6dcd9;max-width:32em}.bs{display:flex;flex-wrap:wrap;gap:12px}
+.tri{position:relative;z-index:2;pointer-events:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;background:var(--sur);border:1px solid var(--line);border-radius:10px;padding:20px 24px;margin-bottom:28px}.tri strong{display:block;font:700 20px/1.2 Saira,Arial,sans-serif}.tri span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.hero .w{min-height:calc(100vh - 140px)}.tx{width:auto;padding:64px 0}.tri{grid-template-columns:minmax(0,1fr);gap:14px}}
+</style>
+<section class="hero" id="portada"><div class="w"><div class="tx"><h1>Ingeniería <span>que deja huella</span></h1>
+<p data-d="portada">Estudios, obras y supervisión para entidades públicas, empresas y familias. Cuéntanos qué necesitas construir y te preparamos una propuesta.</p>
+<div class="bs"><a class="btn" href="#contacto">Pedir una cotización</a><a class="btn alt" href="#ingenieria">Ver servicios</a></div></div>
+<div class="tri"><div><strong>Estudios</strong><span>Expedientes, topografía y estructuras</span></div><div><strong>Obras</strong><span>Edificaciones, vías y saneamiento</span></div><div><strong>Control</strong><span>Supervisión y liquidación</span></div></div></div></section>
+<style>
+#servicios .w>p{margin:16px 0 40px;max-width:60ch}#servicios .w>.nota{margin:36px 0 0;max-width:none}.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}.sv article{background:var(--sur);border:1px solid var(--line);border-radius:10px;padding:28px}.sv article:hover{border-color:#8f3a36}.sv article p{color:var(--mut)}
+.sv svg{width:76px;height:76px;display:block;margin-bottom:16px}.sv p{margin:8px 0 6px}.sv a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);font-weight:700;text-underline-offset:4px}
+.nota{font-size:14px;margin-top:36px;color:var(--mut)}
+</style>
+<section class="band" id="servicios"><div class="w"><h2>Servicios de ingeniería, del estudio a la entrega</h2><p>Puedes encargarnos una sola etapa o el proyecto completo.</p><div class="sv" id="sv"></div>
+<p class="nota">Versión preliminar: lista de servicios propuesta, por confirmar con la empresa.</p></div></section>
+<style>
+.dron{background:linear-gradient(90deg,[[fondo|.88]],[[fondo|.25]] 75%),url(dron.webp) center/cover;min-height:min(46vw,480px);display:flex;align-items:center}.dron .w{width:100%}.dron p{margin:14px 0 26px;max-width:40ch;font-size:18px}
+</style>
+<section class="band dron"><div class="w"><h2>Topografía y fotogrametría con dron</h2><p>Volamos el terreno, tomamos puntos de control y convertimos las fotos en planos y curvas de nivel.</p><a class="btn" href="#contacto" data-n="Topografía">Cotizar un levantamiento</a></div></section>
+<style>
+#trabajo{background:var(--sur)}#trabajo ol{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#trabajo li{position:relative;padding:38px 28px 0 0}#trabajo li::before{content:"";position:absolute;top:7px;left:0;right:0;height:6px;background:var(--red)}
+#trabajo li::after{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--gold)}#trabajo li p{margin-top:8px;color:#e6dfdd}
+@media(max-width:760px){#trabajo ol{grid-template-columns:minmax(0,1fr)}#trabajo li{padding:0 0 32px 42px}#trabajo li::before{top:0;bottom:0;left:7px;right:auto;width:6px;height:auto}}
+</style>
+<section class="band" id="trabajo"><div class="w"><h2>Cómo trabajamos contigo</h2><ol>
+<li><h3>Conversamos</h3><p>Nos cuentas qué necesitas, dónde está el proyecto y para cuándo.</p></li>
+<li><h3>Revisamos el lugar</h3><p>Vemos el terreno y los documentos que ya tengas.</p></li>
+<li><h3>Recibes la propuesta</h3><p>Alcance, plazo y costo por escrito, antes de empezar.</p></li>
+<li><h3>Ejecutamos y entregamos</h3><p>Desarrollamos el trabajo y te entregamos su documentación.</p></li></ol></div></section>
+</div>
+<style>
+.t{font-size:clamp(34px,4.6vw,56px)}.in{margin:18px 0 44px;font-size:18px;max-width:62ch;color:#e6dcd9}[hidden]{display:none!important}
+.g3,.g2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.c{background:var(--sur);border:1px solid var(--line);border-radius:10px;padding:28px}.c p{color:var(--mut);margin-top:10px}.c ul{margin:12px 0 0;padding-left:20px;color:var(--mut)}
+.no{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,80px);align-items:center}.no img{width:min(100%,420px);height:auto;justify-self:center}
+.no dl{margin:0;border-top:1px solid var(--line)}.no dl div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.no dt{font-weight:700}.no dd{margin:0;color:var(--mut)}
+.fila{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) minmax(0,1.3fr) auto;gap:12px 32px;padding:26px 0;border-top:1px solid var(--line);align-items:start}.fila b{display:block;color:var(--gold);font-size:15px}.fila p{color:var(--mut)}.fila a{color:var(--gold);font-weight:700;min-height:44px;text-underline-offset:4px}
+.vac{border-style:dashed;border-color:#7a4a46}.vac svg{width:100%;height:auto;display:block;margin-bottom:20px;border-radius:6px}.vac dl{margin:14px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;color:var(--mut)}.vac dd{margin:0}
+.calc .cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.out{border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.out div{font-size:15px;color:var(--mut)}.out strong{display:block;color:var(--gold);font:700 27px/1.2 Saira,Arial,sans-serif}.calc small{display:block;margin-top:16px;font-size:14px;color:var(--mut)}.calc>svg{display:block;width:100%;height:auto;margin-top:18px}
+.fila{background:var(--sur);padding:24px;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+.fila.ob{grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) minmax(0,.8fr)}
+.tes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:64px}.tes img{display:block;width:100%;height:auto;border-radius:10px}.tes figure{margin:0}.tes figcaption{font-size:14px;color:var(--mut);margin-top:8px}.tes h2{font-size:clamp(23px,2.4vw,31px);line-height:1.2}.tes p{margin-top:14px;color:var(--mut)}
+@media(max-width:860px){.fila.ob,.tes{grid-template-columns:minmax(0,1fr)}.no,.fila{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.pf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.foto{padding:10px;border:1px solid #6b2a2a;border-radius:16px;background:var(--sur)}.vac video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:20px;border-radius:6px;background:#000}.vac:has(video),.vac:has(img){border-style:solid;border-color:var(--line)}
+.prog img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:18px}.prog pre{overflow-x:auto;margin:16px 0 0;padding:16px;border-radius:8px;background:#000;color:#f3e9e6;font:14px/1.55 Consolas,Menlo,monospace}.prog a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--gold);font-weight:700}
+.vac img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:20px;border-radius:6px}dd{overflow-wrap:anywhere}
+.foto svg,.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:9px}
+.pf h2{font-size:26px;color:var(--gold)}.pf .gr{font-size:clamp(19px,1.9vw,25px);line-height:1.6;margin:16px 0 32px}
+@media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<!-- ========== SOBRE MÍ ========== -->
+<div data-v="nosotros" hidden><section class="band" id="persona"><div class="w"><h1 class="t" data-d="nombre">Nombre por confirmar</h1><p class="in" data-d="cargo">Responsable de Cardenas Group S.A.C.</p>
+<div class="pf"><div class="foto" id="foto"><svg viewBox="0 0 400 500" role="img" aria-label="Espacio para la foto del responsable"><path fill="#2a1615" d="M0 0H400V500H0Z"/><path fill="#5a2a28" d="M40 500C40 380 110 335 200 335S360 380 360 500Z"/><circle cx="200" cy="215" r="86" fill="#5a2a28"/><text x="200" y="462" text-anchor="middle" fill="#fff" font-size="21" font-weight="600">Foto por agregar</text></svg></div>
+<div class="no" style="display:block"><h2>Perfil profesional</h2><p class="gr" data-d="perfil">Aquí irá la presentación de la persona: su profesión, su experiencia y el tipo de proyectos que dirige.</p>
+<dl><div><dt>Profesión</dt><dd data-d="profesion">Por confirmar</dd></div><div><dt>Formación</dt><dd data-d="formacion">Por confirmar</dd></div><div><dt>Ciudad</dt><dd data-d="direccion">Por confirmar</dd></div></dl></div></div><h2 style="font-size:26px;color:var(--gold);margin-top:56px">Herramientas de trabajo</h2><ul class="pg" id="pg"></ul></div></section>
+<section class="band" style="background:var(--sur)"><div class="w no"><div><h2>La empresa</h2>
+<p class="in" data-d="empresa">Somos una empresa peruana de ingeniería. Acompañamos cada proyecto desde los primeros estudios hasta el cierre de la obra, con documentos claros y trato directo.</p>
+<dl><div><dt>Razón social</dt><dd>Cardenas Group S.A.C.</dd></div><div><dt>Lema</dt><dd>Ingeniería que deja huella</dd></div><div><dt>RUC</dt><dd data-d="ruc">Por confirmar</dd></div><div><dt>Gerente general</dt><dd data-d="gerente">Por confirmar</dd></div><div><dt>Año de inicio</dt><dd data-d="inicio">Por confirmar</dd></div><div><dt>Zona de trabajo</dt><dd data-d="zona">Por confirmar</dd></div></dl></div>
+<img src="logo.webp" width="900" height="900" alt="Logo de Cardenas Group S.A.C."></div></section></div>
+
+<!-- ========== INGENIERÍA ========== -->
+<div data-v="ingenieria" hidden><section class="band"><div class="w"><h1 class="t">Ingeniería para cada etapa</h1><p class="in">Qué recibes en cada servicio y qué necesitamos de ti para empezar.</p><div id="ing"></div><p class="nota">Versión preliminar: alcance propuesto, por confirmar con la empresa.</p></div></section></div>
+
+<!-- ========== SOFTWARE ========== -->
+<div data-v="software" hidden><section class="band"><div class="w"><h1 class="t">Programas que manejo</h1><p class="in">Mi experiencia en software, según el tipo de trabajo.</p><div class="g3" id="sw"></div><div id="mios" hidden><h2 style="margin:64px 0 24px">Mis programas</h2><div class="g2" id="mp"></div></div></div></section></div>
+
+<!-- ========== PROYECTOS ========== -->
+<div data-v="proyectos" hidden><section class="band"><div class="w"><h1 class="t">Proyectos</h1><p class="in">Obras y vuelos registrados con dron. Presiona play para ver cada video.</p><div class="g3" id="pr"></div><p class="nota">Versión preliminar: lugar, año y servicio de cada video por confirmar.</p></div></section></div>
+
+<!-- ========== INVESTIGACIÓN ========== -->
+<div data-v="investigacion" hidden><section class="band"><div class="w"><h1 class="t">Investigación y guías</h1><p class="in">Conceptos de obra explicados en sencillo, para que entiendas lo que estás contratando.</p><div class="g2" id="gu"></div></div></section></div>
+
+<!-- ========== LAB ========== -->
+<div data-v="lab" hidden><section class="band"><div class="w"><h1 class="t">Lab: calculadoras de obra</h1><p class="in">Cambia los valores y el resultado se actualiza al instante. Sirven para una primera idea; no reemplazan el diseño de un ingeniero.</p><div class="g2">
+<article class="c calc"><h2 style="font-size:24px">Materiales para concreto</h2><div class="cf"><label>Largo (m)<input id="co-l" type="number" min="0" step="any" value="5"></label><label>Ancho (m)<input id="co-a" type="number" min="0" step="any" value="4"></label><label>Espesor (m)<input id="co-e" type="number" min="0" step="any" value="0.10"></label><label>Desperdicio (%)<input id="co-d" type="number" min="0" step="any" value="5"></label><label class="f">Resistencia<select id="co-f"><option value="175">f'c 175 kg/cm²</option><option value="210" selected>f'c 210 kg/cm²</option><option value="280">f'c 280 kg/cm²</option></select></label></div><div class="out" id="co-r"></div><small>Dosificación referencial por m³. La mezcla real depende de los agregados y del diseño de mezcla.</small></article>
+<article class="c calc"><h2 style="font-size:24px">Viga simplemente apoyada</h2><div class="cf"><label>Luz (m)<input id="vi-l" type="number" min="0" step="any" value="5"></label><label>Carga uniforme (kN/m)<input id="vi-w" type="number" min="0" step="any" value="20"></label></div><svg id="vi-s" viewBox="0 0 440 190" role="img" aria-label="Viga con carga uniforme y su diagrama de momento flector"></svg><div class="out" id="vi-r"></div><small>Momento máximo = w × L² / 8, en el centro. Reacción = w × L / 2.</small></article>
+<article class="c calc"><h2 style="font-size:24px">Pendiente del terreno</h2><div class="cf"><label>Desnivel (m)<input id="pe-h" type="number" step="any" value="3"></label><label>Distancia horizontal (m)<input id="pe-d" type="number" min="0" step="any" value="40"></label></div><div class="out" id="pe-r"></div><small>Una pendiente de 8 % sube 8 metros por cada 100 metros de avance.</small></article>
+<article class="c calc"><h2 style="font-size:24px">Conversor de unidades</h2><div class="cf"><label>Valor<input id="un-v" type="number" step="any" value="210"></label><label>De / a<select id="un-t"></select></label></div><div class="out" id="un-r"></div></article>
+</div></div></section></div>
+
+<!-- ========== RECURSOS ========== -->
+<div data-v="recursos" hidden><style>
+.ir{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}.ir a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid var(--line);border-radius:8px;background:var(--sur);text-decoration:none;font-weight:600}.ir a:hover{border-color:var(--gold)}
+.rs{padding-top:56px;scroll-margin-top:60px}.rs>p{margin:12px 0 26px;max-width:64ch}.rec{display:flex;flex-direction:column;align-items:flex-start}.rec h3{font-size:22px}.rec p{flex:1}.rec span{margin-top:8px;font-size:14px;font-weight:600;color:var(--gold)}
+.rec a{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:0 18px;border-radius:6px;border:1.5px solid var(--gold);font-weight:700;text-decoration:none}.rec a:hover,.rec a[download]{background:var(--gold);color:#1a0506}
+@media(max-width:1340px){.rs{scroll-margin-top:110px}}
+</style><section class="band"><div class="w"><h1 class="t">Recursos para ingeniería civil</h1><p class="in">Programas, cursos, libros y plantillas para estudiar y trabajar.</p>
+<nav class="ir" aria-label="Partes de Recursos"><a href="#instaladores">Instaladores</a><a href="#cursos">Cursos</a><a href="#libros">Libros y normas</a><a href="#plantillas">Plantillas de cálculo</a></nav>
+<div class="rs" id="instaladores"><h2>Instaladores</h2><p>Cada botón abre la página oficial del programa, para descargar la versión original y sin virus.</p><div class="g3" id="r-instaladores"></div></div>
+<div class="rs" id="cursos"><h2>Cursos</h2><p>Para aprender a tu ritmo.</p><div class="g3" id="r-cursos"></div></div>
+<div class="rs" id="libros"><h2>Libros y normas</h2><p>Publicaciones que sus autores o entidades ofrecen en sus propias páginas.</p><div class="g3" id="r-libros"></div></div>
+<div class="rs" id="plantillas"><h2>Plantillas de cálculo</h2><p>Archivos de Excel gratuitos. Llena las celdas amarillas y el resto se calcula solo. Revisa los resultados antes de usarlos en una obra.</p><div class="g2" id="r-plantillas"></div></div>
+</div></section></div>
+
+<!-- ========== CONTACTO ========== -->
+<div data-v="contacto" hidden><style>
+#cotizar{background:[[contacto|.84]]}#cotizar .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+#cotizar dl{margin:28px 0 0}#cotizar dt{font-weight:700}#cotizar dd{margin:0 0 14px}form{background:var(--ink);padding:clamp(20px,3vw,38px);border-radius:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{font-weight:600;font-size:15px}input,select,textarea{display:block;width:100%;margin-top:6px;min-height:48px;padding:10px 12px;border:1.5px solid #8a6f6b;border-radius:6px;background:var(--sur);color:#fff;font:16px/1.4 "Open Sans",Arial,sans-serif}
+.f{grid-column:1/-1}#aviso{font-size:14px}
+@media(max-width:760px){#cotizar .w,form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cotizar"><div class="w"><div><h1 class="t">Pide tu cotización</h1><p style="margin-top:16px">Completa los datos y se abrirá WhatsApp con el mensaje listo. Solo tienes que enviarlo.</p>
+<dl><dt>WhatsApp</dt><dd id="tel">Por confirmar</dd><dt>Correo</dt><dd id="mail">Por confirmar</dd><dt>Dirección</dt><dd data-d="direccion">Por confirmar</dd></dl></div>
+<form id="fo"><label>Tu nombre<input id="nombre" autocomplete="name"></label><label>Lugar del proyecto<input id="lugar" placeholder="Distrito y provincia"></label>
+<label class="f">Servicio<select id="servicio"></select></label><label class="f">Qué necesitas<textarea id="detalle" rows="4"></textarea></label>
+<a class="btn f" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Abrir en WhatsApp</a><p class="f" id="aviso"></p></form></div></section></div>
+</main>
+<style>footer{background:[[fondo|.94]];color:#fff;padding:36px max(5vw,16px)}footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}footer img{width:84px}footer div div{margin-right:auto}footer a{display:inline-flex;align-items:center;min-height:44px}</style>
+<footer><div class="w"><img src="logo.webp" alt=""><div><strong>Cardenas Group S.A.C.</strong><br>Ingeniería que deja huella</div><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#recursos">Recursos</a><a href="#contacto">Contacto</a></div></footer>
+<script src="datos.js"></script>
+<script>{
+// Los textos y datos se cambian en datos.py
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),pc='Por confirmar';
+const WA=DATOS.whatsapp.replace(/\D/g,'');
+document.querySelectorAll('[data-d]').forEach(e=>{const v=DATOS[e.dataset.d];if(v)e.textContent=v});
+if(DATOS.correo){const a=document.createElement('a');a.href='mailto:'+DATOS.correo;a.textContent=DATOS.correo;document.getElementById('mail').replaceChildren(a)}
+if(DATOS.foto){const m=new Image();m.src=DATOS.foto;m.alt='Foto de '+(DATOS.nombre||'el responsable');document.getElementById('foto').replaceChildren(m)}
+if(!DATOS.preliminar){document.querySelectorAll('.nota').forEach(e=>e.remove());
+document.querySelectorAll('dd[data-d]').forEach(e=>{if(!DATOS[e.dataset.d]){const p=e.parentElement;if(p.tagName==='DIV')p.remove();else{e.previousElementSibling.remove();e.remove()}}})}
+// Iconos de los servicios, en orden
+const IC=[
+'<path fill="#d3010a" d="M14 6H50L64 20V70H14Z"/><path fill="#8d0308" d="M50 6 64 20H50Z"/><path stroke="#fff" stroke-width="4" d="M23 32H55M23 43H55M23 54H42"/>',
+'<path fill="#fff" d="M20 12H28V70H20Z"/><path fill="#d3010a" d="M6 12H70V20H6Z"/><path fill="#f0aa14" d="M54 20H57V42H54ZM46 42H65V56H46Z"/><path fill="#fff" d="M10 64H38V70H10Z"/>',
+'<path fill="#f0aa14" d="M10 46A28 28 0 0 1 66 46Z"/><path fill="#d3010a" d="M31 14H45V46H31Z"/><path fill="#fff" d="M4 46H72V55H4Z"/>',
+'<path stroke="#fff" stroke-width="5" d="M38 36 18 70M38 36 58 70M38 36V70"/><path fill="#d3010a" d="M22 12H54V34H22Z"/><path fill="#f0aa14" d="M54 17H64V29H54Z"/>',
+'<path fill="#fff" d="M8 10H68V20H8ZM8 38H68V46H8Z"/><path fill="#d3010a" d="M12 20H22V70H12ZM54 20H64V70H54Z"/><path fill="#f0aa14" d="M6 64H28V71H6ZM48 64H70V71H48Z"/>',
+'<path fill="#fff" d="M6 18H32L38 26H70V66H6Z"/><path fill="#d3010a" d="M6 32H70V66H6Z"/><path fill="none" stroke="#fff" stroke-width="5" d="M26 49 35 57 51 41"/>'];
+const S=DATOS.servicios.map((x,i)=>[esc(x.nombre),esc(x.texto),IC[i%IC.length]]);
+const $=i=>document.getElementById(i);
+$('sv').innerHTML=S.map((s,i)=>`<article><svg viewBox="0 0 76 76" aria-hidden="true">${s[2]}</svg><h3>${s[0]}</h3><p>${s[1]}</p><a href="#contacto" data-i="${i}" aria-label="Cotizar ${s[0]}">Cotizar este servicio</a></article>`).join('');
+$('servicio').innerHTML=[...S.map(s=>s[0]),'Otro'].map(s=>`<option>${s}</option>`).join('');
+const upd=()=>{const v=i=>$(i).value.trim();
+const t=`Hola, Cardenas Group.${v('nombre')?` Soy ${v('nombre')}.`:''} Deseo una cotización de: ${v('servicio')}.${v('lugar')?`\nLugar: ${v('lugar')}`:''}${v('detalle')?`\nDetalle: ${v('detalle')}`:''}`;
+$('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`};
+document.querySelector('main').addEventListener('click',e=>{const a=e.target.closest('[data-i],[data-n]');if(a){$('servicio').selectedIndex=a.dataset.n?Math.max(0,DATOS.servicios.findIndex(x=>x.nombre===a.dataset.n)):+a.dataset.i;$('servicio').dispatchEvent(new Event('input',{bubbles:true}))}});
+$('fo').addEventListener('input',upd);$('fo').addEventListener('change',upd);$('fo').addEventListener('submit',e=>e.preventDefault());
+if(WA)$('tel').textContent='+'+WA;else $('aviso').textContent='Versión preliminar: falta el número de la empresa, así que WhatsApp te pedirá elegir un contacto.';
+upd();
+const D=DATOS.servicios.map(x=>[esc(x.recibes),esc(x.necesitamos)]);
+$('ing').innerHTML=S.map((s,i)=>`<div class="fila"><h2 style="font-size:23px">${s[0]}</h2><p><b>Qué recibes</b>${D[i][0]}</p><p><b>Qué necesitamos de ti</b>${D[i][1]}</p><a href="#contacto" data-i="${i}" aria-label="Cotizar ${s[0]}">Cotizar</a></div>`).join('');
+$('pg').innerHTML=DATOS.herramientas.map(x=>`<li><img src="${esc(x.icono)}" width="136" height="136" alt="">${esc(x.nombre)}</li>`).join('');
+$('sw').innerHTML=DATOS.software.map(a=>`<article class="c"><p style="margin:0">${esc(a.uso)}</p><h2 style="font-size:25px;margin-top:4px">${esc(a.nombre)}</h2><p>${esc(a.texto)}</p></article>`).join('');
+const P=['<path fill="#d3010a" d="M110 60H210V160H110Z"/><path stroke="#0d0a0a" stroke-width="6" d="M110 93H210M110 126H210M143 60V160M177 60V160"/>','<path fill="#d3010a" d="M130 160 153 50H167L190 160Z"/><path stroke="#f0aa14" stroke-width="6" stroke-dasharray="16 12" d="M160 56V160"/>','<path fill="none" stroke="#d3010a" stroke-width="9" d="M60 150Q160 20 260 150"/><path stroke="#f0aa14" stroke-width="9" d="M40 92H280"/><path stroke="#d3010a" stroke-width="5" d="M90 92V118M230 92V118M125 92V98M195 92V98"/>'];
+$('pr').innerHTML=DATOS.proyectos.map((x,i)=>`<article class="c vac">${x.video?`<video controls muted loop playsinline preload="none" poster="${esc(x.foto)}" src="${esc(x.video)}" aria-label="${esc(x.nombre)}"></video>`:x.foto?`<img src="${esc(x.foto)}" alt="${esc(x.nombre)}" loading="lazy">`:`<svg viewBox="0 0 320 180" aria-hidden="true"><path fill="#2a1615" d="M0 0H320V180H0Z"/>${P[i%P.length]}<path fill="#4a2422" d="M0 158H320V180H0Z"/></svg>`}<h2 style="font-size:23px">${esc(x.nombre)}</h2><dl>${[["Lugar",x.lugar],["Año",x.anio],["Servicio",x.servicio]].filter(f=>f[1]||DATOS.preliminar).map(f=>`<dt>${f[0]}</dt><dd>${esc(f[1]||pc)}</dd>`).join("")}</dl></article>`).join('');
+if(DATOS.programas.length){$('mios').hidden=false;$('mp').innerHTML=DATOS.programas.map(a=>`<article class="c prog">${a.imagen?`<img src="${esc(a.imagen)}" alt="Captura de ${esc(a.nombre)}">`:''}<h3>${esc(a.nombre)}</h3><p>${esc(a.texto)}</p>${a.codigo?`<pre><code>${esc(a.codigo.trim())}</code></pre>`:''}${a.enlace?`<a href="${esc(a.enlace)}" target="_blank" rel="noopener">Ver programa</a>`:''}</article>`).join('')}
+const rec=(id,txt)=>{const L=DATOS[id];$('r-'+id).innerHTML=L.map(a=>{
+const u=a.archivo||a.enlace||`https://wa.me/${WA}?text=${encodeURIComponent('Hola, Cardenas Group. Quiero información sobre: '+a.nombre)}`;
+return `<article class="c rec"><h3>${esc(a.nombre)}</h3><span>${esc(a.detalle)}</span><p>${esc(a.texto)}</p><a href="${esc(u)}" ${a.archivo?'download':'target="_blank" rel="noopener"'} aria-label="${esc(a.nombre)}: ${a.archivo||a.enlace?txt:'pedir información'}">${a.archivo||a.enlace?txt:'Pedir información'}</a></article>`}).join('');
+if(!L.length){$(id).remove();document.querySelector(`.ir a[href="#${id}"]`).remove()}};
+rec('instaladores','Ir a la página oficial');rec('cursos','Ver curso');rec('libros','Abrir');rec('plantillas','Descargar Excel');
+$('gu').innerHTML=DATOS.guias.map(a=>`<article class="c"><h2 style="font-size:23px">${esc(a.titulo)}</h2><p>${esc(a.texto)}</p></article>`).join('');
+// Lab
+const n=i=>parseFloat($(i).value)||0,f=(x,d=2)=>x.toLocaleString('es-PE',{maximumFractionDigits:d}),out=(i,a)=>$(i).innerHTML=a.map(([v,t])=>`<div><strong>${v}</strong>${t}</div>`).join('');
+// Por m³: bolsas de cemento de 42.5 kg, arena m³, piedra m³, agua m³
+const M={175:[8.43,.54,.55,.185],210:[9.73,.52,.53,.186],280:[13.34,.45,.51,.189]};
+const U=[['kg/cm² a MPa',.0980665,'MPa'],['MPa a kg/cm²',10.19716,'kg/cm²'],['tonelada-fuerza a kN',9.80665,'kN'],['kN a tonelada-fuerza',.1019716,'tonelada-fuerza'],['pulgadas a cm',2.54,'cm'],['pies a metros',.3048,'m'],['hectáreas a m²',10000,'m²'],['m³ a litros',1000,'litros']];
+$('un-t').innerHTML=U.map((u,i)=>`<option value="${i}">${u[0]}</option>`).join('');
+const lab=()=>{const v=Math.max(0,n('co-l')*n('co-a')*n('co-e'))*(1+Math.max(0,n('co-d'))/100),m=M[$('co-f').value];
+out('co-r',[[f(v)+' m³','Concreto, con desperdicio'],[Math.ceil(v*m[0]-1e-9)+' bolsas','Cemento de 42.5 kg'],[f(v*m[1])+' m³','Arena gruesa'],[f(v*m[2])+' m³','Piedra chancada'],[f(v*m[3]*1000,0)+' litros','Agua']]);
+const l=Math.max(0,n('vi-l')),w=Math.max(0,n('vi-w'));out('vi-r',[[f(w*l*l/8)+' kN·m','Momento máximo'],[f(w*l/2)+' kN','Reacción en cada apoyo']]);
+let a='';for(let x=40;x<=400;x+=30)a+=`M${x} 14V38M${x-4} 31L${x} 39 ${x+4} 31`;
+$('vi-s').innerHTML=`<path fill="none" stroke="#f0aa14" stroke-width="2" d="M40 14H400${a}"/><path fill="#d3010a" d="M36 42H404V56H36Z"/><path fill="#fff" d="M40 56 28 76H52ZM400 56 388 76H412Z"/><path fill="#d3010a" fill-opacity=".35" stroke="#ff5a5f" stroke-width="2.5" d="M40 100H400Q220 230 40 100Z"/><text x="220" y="136" text-anchor="middle" fill="#fff" font-size="15">${w*l?'Mmáx '+f(w*l*l/8)+' kN·m':'Ingresa luz y carga'}</text><text x="220" y="185" text-anchor="middle" fill="#cbbfbc" font-size="14">Diagrama de momento, L = ${f(l)} m</text>`;
+const h=n('pe-h'),d=n('pe-d');out('pe-r',d>0?[[f(h/d*100)+' %','Pendiente'],[f(Math.atan(h/d)*180/Math.PI)+'°','Ángulo'],[f(Math.hypot(h,d))+' m','Longitud inclinada']]:[['—','Ingresa una distancia mayor que cero']]);
+const u=U[+$('un-t').value];out('un-r',[[f(n('un-v')*u[1],3)+' '+u[2],f(n('un-v'),3)+' '+u[0].split(' a ')[0]]])};
+const lv=document.querySelector('[data-v=lab]');lv.addEventListener('input',lab);lv.addEventListener('change',lab);lab();
+// Secciones: cada opción del menú muestra su vista
+const A={instaladores:'recursos',cursos:'recursos',libros:'recursos',plantillas:'recursos',servicios:'inicio',trabajo:'inicio',cotizar:'contacto'},vs=[...document.querySelectorAll('[data-v]')];
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;let fk='';
+const fondo=k=>{if(k===fk)return;fk=k;const b=DATOS.fondos[k]||{},c=$('fondo');c.className=k==='inicio'?'ini':'';c.style.backgroundImage=b.foto?`url("${encodeURI(b.foto)}")`:'none';c.replaceChildren();
+if(b.video&&!quieto){const v=document.createElement('video');v.muted=v.loop=v.playsInline=v.autoplay=true;v.src=b.video;c.append(v);v.play().catch(()=>{})}};
+const go=(e)=>{const q=location.hash.slice(1),k=A[q]||(vs.some(x=>x.dataset.v===q)?q:'inicio');vs.forEach(x=>x.hidden=x.dataset.v!==k);fondo(k);
+document.querySelectorAll('#menu a').forEach(a=>{if(a.hash==='#'+k){a.setAttribute('aria-current','page');const m=$('menu');m.scrollLeft=a.offsetLeft-m.offsetLeft-(m.clientWidth-a.offsetWidth)/2}else a.removeAttribute('aria-current')});
+if(A[q]&&$(q))$(q).scrollIntoView({behavior:'instant'});else if(e)scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',go);go();
+}</script>
+
+</body></html>

@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cardenas Group S.A.C.</title>
-<meta name="claude:search" content="Página web de la empresa de ingeniería Cardenas Group S.A.C. Tiene ocho secciones: inicio, sobre mí, ingeniería, software, proyectos, investigación, lab con calculadoras de obra y contacto, con un formulario que prepara un pedido de cotización para WhatsApp. Fondo oscuro con rojo y dorado, y videos de dron de obras detrás del contenido. Sitio corporativo, landing de empresa constructora.">
-<meta name="description" content="Cardenas Group S.A.C., ingeniería en Andahuaylas: expedientes técnicos, obras, supervisión, topografía con dron, estructuras y liquidación de obras.">
+<meta name="description" content="Expedientes técnicos, obras, supervisión, topografía con dron, estructuras y liquidación de obras. Andahuaylas, Apurímac.">
 <!-- Vista previa al compartir el enlace -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
@@ -20,8 +19,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
 <style>
 @font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
-/* COLORES: cámbialos aquí. red = rojo, gold = dorado, ink = fondo, sur = tarjetas */
-:root{--red:#d3010a;--deep:#8d0308;--ink:#0d0a0a;--sur:rgba(24,17,17,.88);--line:#3a2624;--mut:#ddd3d0;--gold:#f0aa14;--white:#fff}
+/* Los colores se cambian en datos.py */
+:root{--red:#d3010a;--ink:#0d0a0a;--sur:rgba(24,17,17,.88);--line:#3a2624;--mut:#ddd3d0;--gold:#f0aa14;--white:#fff}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
 body{margin:0;color-scheme:dark;background:var(--ink);color:#fff;font:17px/1.6 "Open Sans",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Saira,"Arial Black",sans-serif;font-stretch:112%;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
@@ -42,15 +41,14 @@ h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:21px}p{margin:0}a{color:inherit
 header{position:sticky;top:0;z-index:5;background:rgba(13,10,10,.98);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 header .w{display:flex;align-items:center;gap:26px}
 .brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font:700 18px/1.1 Saira,Arial,sans-serif}
-/* FONDO DEL LOGO: un solo color, cámbialo aquí */
 .brand img,.no img,footer img{background:#2a2422}
 .brand img{width:206px;height:auto;padding:8px 14px;border-radius:10px}.no img{padding:20px;border-radius:50%}footer img{padding:6px;border-radius:50%}nav.m{display:flex;gap:2px;padding:5px;border:1px solid var(--line);border-radius:11px;background:var(--sur);overflow-x:auto;scrollbar-width:none}
 nav.m a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border:1px solid transparent;border-radius:8px;text-decoration:none;font-size:15px;color:var(--mut)}
 nav.m a:hover{color:#fff}nav.m a[aria-current]{color:#fff;font-weight:600;background:#4a0d10;border-color:#a8262b}header .btn{min-height:44px;padding:8px 18px}
-@media(max-width:1200px){header .w{flex-wrap:wrap;gap:10px 16px}.brand{flex:1 1 0}nav.m{order:3;width:100%}}
+@media(max-width:1340px){header .w{flex-wrap:wrap;gap:10px 16px}.brand{flex:1 1 0}nav.m{order:3;width:100%}}
 </style>
 <header><div class="w"><a class="brand" href="#inicio"><img src="logo-horizontal.webp" width="860" height="284" alt="Cardenas Group S.A.C., inicio"></a>
-<nav class="m" id="menu" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#contacto">Cotizar</a></div></header>
+<nav class="m" id="menu" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#recursos">Recursos</a><a href="#contacto">Contacto</a></nav><a class="btn" href="#contacto">Cotizar</a></div></header>
 <main>
 <!-- ========== INICIO ========== -->
 <div data-v="inicio">
@@ -108,6 +106,7 @@ nav.m a:hover{color:#fff}nav.m a[aria-current]{color:#fff;font-weight:600;backgr
 <style>
 .pf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
 .foto{padding:10px;border:1px solid #6b2a2a;border-radius:16px;background:var(--sur)}.vac video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:20px;border-radius:6px;background:#000}.vac:has(video),.vac:has(img){border-style:solid;border-color:var(--line)}
+.prog img{display:block;width:100%;height:auto;border-radius:6px;margin-bottom:18px}.prog pre{overflow-x:auto;margin:16px 0 0;padding:16px;border-radius:8px;background:#000;color:#f3e9e6;font:14px/1.55 Consolas,Menlo,monospace}.prog a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--gold);font-weight:700}
 .vac img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:20px;border-radius:6px}dd{overflow-wrap:anywhere}
 .foto svg,.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:9px}
 .pf h2{font-size:26px;color:var(--gold)}.pf .gr{font-size:clamp(19px,1.9vw,25px);line-height:1.6;margin:16px 0 32px}
@@ -128,7 +127,7 @@ nav.m a:hover{color:#fff}nav.m a[aria-current]{color:#fff;font-weight:600;backgr
 <div data-v="ingenieria" hidden><section class="band"><div class="w"><h1 class="t">Ingeniería para cada etapa</h1><p class="in">Qué recibes en cada servicio y qué necesitamos de ti para empezar.</p><div id="ing"></div><p class="nota">Versión preliminar: alcance propuesto, por confirmar con la empresa.</p></div></section></div>
 
 <!-- ========== SOFTWARE ========== -->
-<div data-v="software" hidden><section class="band"><div class="w"><h1 class="t">Programas que manejo</h1><p class="in">Mi experiencia en software, según el tipo de trabajo.</p><div class="g3" id="sw"></div></div></section></div>
+<div data-v="software" hidden><section class="band"><div class="w"><h1 class="t">Programas que manejo</h1><p class="in">Mi experiencia en software, según el tipo de trabajo.</p><div class="g3" id="sw"></div><div id="mios" hidden><h2 style="margin:64px 0 24px">Mis programas</h2><div class="g2" id="mp"></div></div></div></section></div>
 
 <!-- ========== PROYECTOS ========== -->
 <div data-v="proyectos" hidden><section class="band"><div class="w"><h1 class="t">Proyectos</h1><p class="in">Obras y vuelos registrados con dron. Presiona play para ver cada video.</p><div class="g3" id="pr"></div><p class="nota">Versión preliminar: lugar, año y servicio de cada video por confirmar.</p></div></section></div>
@@ -144,9 +143,23 @@ nav.m a:hover{color:#fff}nav.m a[aria-current]{color:#fff;font-weight:600;backgr
 <article class="c calc"><h2 style="font-size:24px">Conversor de unidades</h2><div class="cf"><label>Valor<input id="un-v" type="number" step="any" value="210"></label><label>De / a<select id="un-t"></select></label></div><div class="out" id="un-r"></div></article>
 </div></div></section></div>
 
+<!-- ========== RECURSOS ========== -->
+<div data-v="recursos" hidden><style>
+.ir{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}.ir a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid var(--line);border-radius:8px;background:var(--sur);text-decoration:none;font-weight:600}.ir a:hover{border-color:var(--gold)}
+.rs{padding-top:56px;scroll-margin-top:60px}.rs>p{margin:12px 0 26px;max-width:64ch}.rec{display:flex;flex-direction:column;align-items:flex-start}.rec h3{font-size:22px}.rec p{flex:1}.rec span{margin-top:8px;font-size:14px;font-weight:600;color:var(--gold)}
+.rec a{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:0 18px;border-radius:6px;border:1.5px solid var(--gold);font-weight:700;text-decoration:none}.rec a:hover,.rec a[download]{background:var(--gold);color:#1a0506}
+@media(max-width:1340px){.rs{scroll-margin-top:110px}}
+</style><section class="band"><div class="w"><h1 class="t">Recursos para ingeniería civil</h1><p class="in">Programas, cursos, libros y plantillas para estudiar y trabajar.</p>
+<nav class="ir" aria-label="Partes de Recursos"><a href="#instaladores">Instaladores</a><a href="#cursos">Cursos</a><a href="#libros">Libros y normas</a><a href="#plantillas">Plantillas de cálculo</a></nav>
+<div class="rs" id="instaladores"><h2>Instaladores</h2><p>Cada botón abre la página oficial del programa, para descargar la versión original y sin virus.</p><div class="g3" id="r-instaladores"></div></div>
+<div class="rs" id="cursos"><h2>Cursos</h2><p>Para aprender a tu ritmo.</p><div class="g3" id="r-cursos"></div></div>
+<div class="rs" id="libros"><h2>Libros y normas</h2><p>Publicaciones que sus autores o entidades ofrecen en sus propias páginas.</p><div class="g3" id="r-libros"></div></div>
+<div class="rs" id="plantillas"><h2>Plantillas de cálculo</h2><p>Archivos de Excel gratuitos. Llena las celdas amarillas y el resto se calcula solo. Revisa los resultados antes de usarlos en una obra.</p><div class="g2" id="r-plantillas"></div></div>
+</div></section></div>
+
 <!-- ========== CONTACTO ========== -->
 <div data-v="contacto" hidden><style>
-#cotizar{background:linear-gradient(120deg,rgba(176,2,10,.86),rgba(110,3,8,.8))}#cotizar .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+#cotizar{background:rgba(143,3,10,.84)}#cotizar .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
 #cotizar dl{margin:28px 0 0}#cotizar dt{font-weight:700}#cotizar dd{margin:0 0 14px}form{background:var(--ink);padding:clamp(20px,3vw,38px);border-radius:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 label{font-weight:600;font-size:15px}input,select,textarea{display:block;width:100%;margin-top:6px;min-height:48px;padding:10px 12px;border:1.5px solid #8a6f6b;border-radius:6px;background:var(--sur);color:#fff;font:16px/1.4 "Open Sans",Arial,sans-serif}
 .f{grid-column:1/-1}#aviso{font-size:14px}
@@ -159,10 +172,10 @@ label{font-weight:600;font-size:15px}input,select,textarea{display:block;width:1
 <a class="btn f" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Abrir en WhatsApp</a><p class="f" id="aviso"></p></form></div></section></div>
 </main>
 <style>footer{background:rgba(13,10,10,.94);color:#fff;padding:36px max(5vw,16px)}footer .w{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}footer img{width:84px}footer div div{margin-right:auto}footer a{display:inline-flex;align-items:center;min-height:44px}</style>
-<footer><div class="w"><img src="logo.webp" alt=""><div><strong>Cardenas Group S.A.C.</strong><br>Ingeniería que deja huella</div><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#contacto">Contacto</a></div></footer>
+<footer><div class="w"><img src="logo.webp" alt=""><div><strong>Cardenas Group S.A.C.</strong><br>Ingeniería que deja huella</div><a href="#inicio">Inicio</a><a href="#nosotros">Sobre mí</a><a href="#ingenieria">Ingeniería</a><a href="#software">Software</a><a href="#proyectos">Proyectos</a><a href="#investigacion">Investigación</a><a href="#lab">Lab</a><a href="#recursos">Recursos</a><a href="#contacto">Contacto</a></div></footer>
 <script src="datos.js"></script>
 <script>{
-// Los textos y datos se cambian en datos.js
+// Los textos y datos se cambian en datos.py
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),pc='Por confirmar';
 const WA=DATOS.whatsapp.replace(/\D/g,'');
 document.querySelectorAll('[data-d]').forEach(e=>{const v=DATOS[e.dataset.d];if(v)e.textContent=v});
@@ -195,7 +208,13 @@ $('pg').innerHTML=DATOS.herramientas.map(x=>`<li><img src="${esc(x.icono)}" widt
 $('sw').innerHTML=DATOS.software.map(a=>`<article class="c"><p style="margin:0">${esc(a.uso)}</p><h2 style="font-size:25px;margin-top:4px">${esc(a.nombre)}</h2><p>${esc(a.texto)}</p></article>`).join('');
 const P=['<path fill="#d3010a" d="M110 60H210V160H110Z"/><path stroke="#0d0a0a" stroke-width="6" d="M110 93H210M110 126H210M143 60V160M177 60V160"/>','<path fill="#d3010a" d="M130 160 153 50H167L190 160Z"/><path stroke="#f0aa14" stroke-width="6" stroke-dasharray="16 12" d="M160 56V160"/>','<path fill="none" stroke="#d3010a" stroke-width="9" d="M60 150Q160 20 260 150"/><path stroke="#f0aa14" stroke-width="9" d="M40 92H280"/><path stroke="#d3010a" stroke-width="5" d="M90 92V118M230 92V118M125 92V98M195 92V98"/>'];
 $('pr').innerHTML=DATOS.proyectos.map((x,i)=>`<article class="c vac">${x.video?`<video controls muted loop playsinline preload="none" poster="${esc(x.foto)}" src="${esc(x.video)}" aria-label="${esc(x.nombre)}"></video>`:x.foto?`<img src="${esc(x.foto)}" alt="${esc(x.nombre)}" loading="lazy">`:`<svg viewBox="0 0 320 180" aria-hidden="true"><path fill="#2a1615" d="M0 0H320V180H0Z"/>${P[i%P.length]}<path fill="#4a2422" d="M0 158H320V180H0Z"/></svg>`}<h2 style="font-size:23px">${esc(x.nombre)}</h2><dl>${[["Lugar",x.lugar],["Año",x.anio],["Servicio",x.servicio]].filter(f=>f[1]||DATOS.preliminar).map(f=>`<dt>${f[0]}</dt><dd>${esc(f[1]||pc)}</dd>`).join("")}</dl></article>`).join('');
-$('gu').innerHTML=[['¿Qué es un expediente técnico?','Es la receta completa de una obra: dice qué se construye, con qué materiales, cuánto cuesta y en cuánto tiempo. Sin receta, cada quien cocina a su manera y nadie puede controlar el gasto.'],['¿Cómo se leen las curvas de nivel?','Cada línea une puntos de igual altura, como la marca que deja el agua en un balde. Líneas muy juntas indican una ladera empinada; líneas separadas, un terreno casi plano.'],['¿Por qué se cura el concreto?','El concreto endurece por una reacción con el agua, no por secarse. Si pierde agua muy pronto, queda más débil y se fisura. Por eso se mantiene húmedo los primeros días.'],['¿Por qué se rompen probetas de concreto?','Son muestras de la misma mezcla que entra a la obra. Se ensayan normalmente a los 28 días para comprobar que alcanzó la resistencia pedida en los planos.'],['¿Para qué sirve un estudio de suelos?','Muestra qué tan firme es el terreno y a qué profundidad cimentar. Es como revisar el piso antes de apoyar una escalera: el mismo edificio necesita otra base si el suelo es blando.'],['¿Qué es la liquidación de obra?','Es el cierre de cuentas: compara lo contratado, lo ejecutado y lo pagado, y define el saldo final. Se sustenta con valorizaciones, metrados y cuaderno de obra.']].map(a=>`<article class="c"><h2 style="font-size:23px">${a[0]}</h2><p>${a[1]}</p></article>`).join('');
+if(DATOS.programas.length){$('mios').hidden=false;$('mp').innerHTML=DATOS.programas.map(a=>`<article class="c prog">${a.imagen?`<img src="${esc(a.imagen)}" alt="Captura de ${esc(a.nombre)}">`:''}<h3>${esc(a.nombre)}</h3><p>${esc(a.texto)}</p>${a.codigo?`<pre><code>${esc(a.codigo.trim())}</code></pre>`:''}${a.enlace?`<a href="${esc(a.enlace)}" target="_blank" rel="noopener">Ver programa</a>`:''}</article>`).join('')}
+const rec=(id,txt)=>{const L=DATOS[id];$('r-'+id).innerHTML=L.map(a=>{
+const u=a.archivo||a.enlace||`https://wa.me/${WA}?text=${encodeURIComponent('Hola, Cardenas Group. Quiero información sobre: '+a.nombre)}`;
+return `<article class="c rec"><h3>${esc(a.nombre)}</h3><span>${esc(a.detalle)}</span><p>${esc(a.texto)}</p><a href="${esc(u)}" ${a.archivo?'download':'target="_blank" rel="noopener"'} aria-label="${esc(a.nombre)}: ${a.archivo||a.enlace?txt:'pedir información'}">${a.archivo||a.enlace?txt:'Pedir información'}</a></article>`}).join('');
+if(!L.length){$(id).remove();document.querySelector(`.ir a[href="#${id}"]`).remove()}};
+rec('instaladores','Ir a la página oficial');rec('cursos','Ver curso');rec('libros','Abrir');rec('plantillas','Descargar Excel');
+$('gu').innerHTML=DATOS.guias.map(a=>`<article class="c"><h2 style="font-size:23px">${esc(a.titulo)}</h2><p>${esc(a.texto)}</p></article>`).join('');
 // Lab
 const n=i=>parseFloat($(i).value)||0,f=(x,d=2)=>x.toLocaleString('es-PE',{maximumFractionDigits:d}),out=(i,a)=>$(i).innerHTML=a.map(([v,t])=>`<div><strong>${v}</strong>${t}</div>`).join('');
 // Por m³: bolsas de cemento de 42.5 kg, arena m³, piedra m³, agua m³
@@ -211,14 +230,14 @@ const h=n('pe-h'),d=n('pe-d');out('pe-r',d>0?[[f(h/d*100)+' %','Pendiente'],[f(M
 const u=U[+$('un-t').value];out('un-r',[[f(n('un-v')*u[1],3)+' '+u[2],f(n('un-v'),3)+' '+u[0].split(' a ')[0]]])};
 const lv=document.querySelector('[data-v=lab]');lv.addEventListener('input',lab);lv.addEventListener('change',lab);lab();
 // Secciones: cada opción del menú muestra su vista
-const A={servicios:'inicio',trabajo:'inicio',cotizar:'contacto'},vs=[...document.querySelectorAll('[data-v]')];
+const A={instaladores:'recursos',cursos:'recursos',libros:'recursos',plantillas:'recursos',servicios:'inicio',trabajo:'inicio',cotizar:'contacto'},vs=[...document.querySelectorAll('[data-v]')];
 const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;let fk='';
 const fondo=k=>{if(k===fk)return;fk=k;const b=DATOS.fondos[k]||{},c=$('fondo');c.className=k==='inicio'?'ini':'';c.style.backgroundImage=b.foto?`url("${encodeURI(b.foto)}")`:'none';c.replaceChildren();
 if(b.video&&!quieto){const v=document.createElement('video');v.muted=v.loop=v.playsInline=v.autoplay=true;v.src=b.video;c.append(v);v.play().catch(()=>{})}};
 const go=(e)=>{const q=location.hash.slice(1),k=A[q]||(vs.some(x=>x.dataset.v===q)?q:'inicio');vs.forEach(x=>x.hidden=x.dataset.v!==k);fondo(k);
 document.querySelectorAll('#menu a').forEach(a=>{if(a.hash==='#'+k){a.setAttribute('aria-current','page');const m=$('menu');m.scrollLeft=a.offsetLeft-m.offsetLeft-(m.clientWidth-a.offsetWidth)/2}else a.removeAttribute('aria-current')});
-if(A[q])$(q).scrollIntoView({behavior:'instant'});else if(e)scrollTo({top:0,behavior:'instant'})};
+if(A[q]&&$(q))$(q).scrollIntoView({behavior:'instant'});else if(e)scrollTo({top:0,behavior:'instant'})};
 addEventListener('hashchange',go);go();
 }</script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
 </body></html>
